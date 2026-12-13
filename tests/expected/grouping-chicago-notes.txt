@@ -1,0 +1,32 @@
+pc:1 |2 |3 |4
+bracket:5
+pct: Doe6 | Doe7
+words stay put:8
+different authors: Sam Kapoor9 and Yu Deng10 |1112
+same author: Jan Roe13 and Jan Roe14 |15 |16
+
+Bibliography
+Deng, Yu. Identifying. P, 2024.
+Doe, Jane. Frogs. P, 1999.
+Kapoor, Sam. Recommendations. P, 2024.
+Roe, Jan. Alpha. P, 2011.
+Roe, Jan. Beta. P, 2011.
+Smith, John, Amy Jones, Carl Brown, and Dan Lee. “Flies.” J 1 (2004): 300–320.
+
+  1Jane Doe, Frogs (P, 1999); John Smith et al., “Flies,” J 1 (2004): 300–320.
+  2Doe, Frogs, 3; Smith et al., “Flies,” 4.
+  3see Doe, Frogs, 3; Smith et al., “Flies”.
+  4Doe, Frogs; Smith et al., “Flies”.
+  5Doe, Frogs, 3; Smith et al., “Flies,” 4.
+  6Frogs, 3; Smith et al., “Flies”.
+  7Frogs; Smith et al., “Flies”.
+  8Doe, Frogs, cf. (Smith et al., “Flies”).
+  9Recommendations.
+  10Identifying, 3.
+  11Recommendations, 3.
+  12Identifying, 3.
+  13Alpha.
+  14Beta.
+  15Roe, Alpha.
+  16Roe, Beta.
+

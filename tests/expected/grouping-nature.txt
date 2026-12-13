@@ -1,0 +1,15 @@
+pc:1,2 |1,2 | see 1,2 |1,2
+bracket:1,2
+pct: Doe, J.1,2 | Doe, J.1,2
+words stay put: 1, cf. 2
+different authors: Kapoor, S.3 and Deng, Y.4 |34
+same author: Roe, J.5 and Roe, J.6 |5 |6
+
+Bibliography
+1. Doe, J. Frogs. (P, 1999).
+2. Smith, J., Jones, A., Brown, C. & Lee, D. Flies. J 1, 300–320 (2004).
+3. Kapoor, S. Recommendations. (P, 2024).
+4. Deng, Y. Identifying. (P, 2024).
+5. Roe, J. Alpha. (P, 2011).
+6. Roe, J. Beta. (P, 2011).
+

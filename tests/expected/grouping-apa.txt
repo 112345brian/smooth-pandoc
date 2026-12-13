@@ -1,0 +1,15 @@
+pc: (Doe, 1999; Smith et al., 2004) | (Doe, 1999, p. 3; Smith et al., 2004, p. 4) | (see Doe, 1999, p. 3; Smith et al., 2004) | (Doe, 1999; Smith et al., 2004)
+bracket: (Doe, 1999, p. 3; Smith et al., 2004, p. 4)
+pct: Doe (1999, p. 3; Smith et al., 2004) | Doe (1999; Smith et al., 2004)
+words stay put: (Doe, 1999, cf. (Smith et al., 2004))
+different authors: Kapoor (2024) and Deng (2024, p. 3) | (2024, p. 3) (2024, p. 3)
+same author: Roe (2011a) and Roe (2011b) | (Roe, 2011a) | (Roe, 2011b)
+
+Bibliography
+Deng, Y. (2024). Identifying. P.
+Doe, J. (1999). Frogs. P.
+Kapoor, S. (2024). Recommendations. P.
+Roe, J. (2011a). Alpha. P.
+Roe, J. (2011b). Beta. P.
+Smith, J., Jones, A., Brown, C., & Lee, D. (2004). Flies. J, 1, 300–320.
+
