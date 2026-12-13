@@ -35,6 +35,7 @@ for style in apsa ieee chicago-notes apa nature; do
   golden "features-$style" tests/cases/features.typ --input "style=$style"
   golden "native-$style" tests/cases/native.typ --input "style=$style"
   golden "bare-$style" tests/cases/bare.typ --input "style=$style"
+  golden "review-$style" tests/cases/review.typ --input "style=$style"
 done
 golden setup tests/cases/setup.typ
 golden builtin tests/cases/builtin.typ

@@ -1,0 +1,31 @@
+1. Heading
+refs inside:1 |2 |3
+links:4 |5 |6
+e-mail:7 |8
+own footnote9
+1. a
+1. b
+set prose: Doe10 | Doe11
+bare: Doe12 |13
+                                                                                     x
+                                                                                 Figure 1: c
+
+Bibliography
+Doe, Jane. Frogs. P, 1999.
+Lewis, David. Plurality. P, 1986.
+Smith, John, Amy Jones, Carl Brown, and Dan Lee. “Flies.” J 1 (2004): 300–320.
+
+  1Jane Doe, Frogs (P, 1999), 3, see Figure 1.
+  2Doe, Frogs, 3, cf. (John Smith et al., “Flies,” J 1 (2004): 300–320).
+  3Doe, Frogs, 3, see Figure 1.
+  4Doe, Frogs, 3, online version.
+  5Doe, Frogs, 3, https://example.org/y.
+  6Doe, Frogs, 3, mailto:j@example.org.
+  7see jane@doe99.org, then Doe, Frogs, 3.
+  8Doe, Frogs, 3; write bob@example.org.
+  9plain (Doe, Frogs) and (Doe, Frogs, 3) and (Smith et al., “Flies”)
+  10see Frogs, 3.
+  11Frogs, 3.
+  12Frogs.
+  13Doe, Frogs.
+

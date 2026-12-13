@@ -1,0 +1,19 @@
+1. Heading
+refs inside: [1, p. 3, see Figure 1] | [1, p. 3, cf. [2]] | [1, p. 3, see Figure 1]
+links: [1, p. 3, online version] | [1, p. 3, https://example.org/y] | [1, p. 3, mailto:j@example.org]
+e-mail: see jane@doe99.org, then [1, p. 3] | [1, p. 3; write bob@example.org]
+own footnote1
+1. a
+1. b
+set prose: J. Doe see [1, p. 3] | J. Doe [1, p. 3]
+bare: J. Doe [1] | [1]
+                                                                                                      x
+                                                                                                  Figure 1: c
+
+Bibliography
+[1] J. Doe, Frogs. P, 1999.
+[2] J. Smith, A. Jones, C. Brown, and D. Lee, “Flies,” J, vol. 1, pp. 300–320, 2004.
+[3] D. Lewis, Plurality. P, 1986.
+
+  1plain [1] and [1, p. 3] and [2]
+

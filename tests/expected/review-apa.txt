@@ -1,0 +1,19 @@
+1. Heading
+refs inside: (Doe, 1999, p. 3, see Figure 1) | (Doe, 1999, p. 3, cf. (Smith et al., 2004)) | (Doe, 1999, p. 3, see Figure 1)
+links: (Doe, 1999, p. 3, online version) | (Doe, 1999, p. 3, https://example.org/y) | (Doe, 1999, p. 3, mailto:j@example.org)
+e-mail: (see jane@doe99.org, then Doe, 1999, p. 3) | (Doe, 1999, p. 3; write bob@example.org)
+own footnote1
+1. a
+1. b
+set prose: Doe (see 1999, p. 3) | Doe (1999, p. 3)
+bare: Doe (1999) | (Doe, 1999)
+                                                                                                         x
+                                                                                                     Figure 1: c
+
+Bibliography
+Doe, J. (1999). Frogs. P.
+Lewis, D. (1986). Plurality. P.
+Smith, J., Jones, A., Brown, C., & Lee, D. (2004). Flies. J, 1, 300–320.
+
+  1plain (Doe, 1999) and (Doe, 1999, p. 3) and (Smith et al., 2004)
+
