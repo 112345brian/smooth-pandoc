@@ -1,0 +1,8 @@
+A (Doe, 1999a, p. 3) B Doe (1999a) C see (Doe, 1999a, p. 3); (Smith et al., 2004) D
+Native: (Doe, 1999a, p. 3) | see (Doe, 1999a, p. 3) | Doe (1999a) | Doe (1999a, p. 3) | Doe (1999a, p. 3) | (Doe, 1999a; Smith et al., 2004, p. 3)
+
+Bibliography
+[1] J. Doe, Frogs. P, 1999a.
+[2] J. Smith, A. Jones, C. Brown, and D. Lee, “Flies,” J, vol. 1, pp. 300–320, 2004.
+[3] J. Doe, Toads. P, 1999b.
+

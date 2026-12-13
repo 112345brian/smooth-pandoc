@@ -1,0 +1,38 @@
+locator:1 |2 |3 |4
+suffix:5 |6 |7
+prefix:8 |9
+suppress:10 |11
+several:12 |13 |14
+in text: Doe15 | Doe16 | Doe17 | Doe18
+native merging:19 |20 |21
+untouched:22 | Doe | 1999
+footnote: text.23
+
+Bibliography
+Doe, Jane. Frogs. P, 1999.
+Smith, John, Amy Jones, Carl Brown, and Dan Lee. “Flies.” J 1 (2004): 300–320.
+
+  1Jane Doe, Frogs (P, 1999), 319–20.
+  2John Smith et al., “Flies,” J 1 (2004): chap. 2.
+  3Doe, Frogs, 319–20.
+  4Doe, Frogs, 3.
+  5Doe, Frogs, 3, emphasis added.
+  6Doe, Frogs, emphasis added.
+  7Doe, Frogs, 3, and passim.
+  8see Doe, Frogs, 3.
+  9see Doe, Frogs.
+  10Frogs.
+  11Frogs, 3.
+  12Doe, Frogs, 3; also Smith et al., “Flies,” chap. 1.
+  13see Doe, Frogs, 3; Smith et al., “Flies,” 4.
+  14Doe, Frogs; Smith et al., “Flies”.
+  15Frogs.
+  16Frogs, 33.
+  17Frogs, 33; also Smith et al., “Flies”.
+  18Frogs, 33.
+  19Doe, Frogs; Smith et al., “Flies”.
+  20Doe, Frogs, 3; Smith et al., “Flies”.
+  21Smith et al., “Flies”; Doe, Frogs, 3.
+  22Doe, Frogs.
+  23Explicit (Doe, Frogs, 3) and Doe, Frogs, 4 here.
+

@@ -1,0 +1,13 @@
+A see [1, pp. 319–320] and passim, also [2, Ch. 1].
+B J. Doe [2, pp. 319–320] says. C [1, pp. 1234–1239]. D J. Smith, A. Jones, C. Brown, and D. Lee [1] says.
+E [1], [2]. F [1, pp. 101–108], [2, ii, A], x. G [2, Sec. 3], [3, pp. 4–6, 9]
+H.1
+Q cf. [2, p. 12] emphasis added, [1] R [2], 99 years later S [1], [2] T [2] [1]
+
+Bibliography
+[1] J. Smith, A. Jones, C. Brown, and D. Lee, “Flies,” J, vol. 1, pp. 300–320, 2004.
+[2] J. Doe, Frogs. P, 1999.
+[3] J. Doe, Toads. P, 1999.
+
+  1Explicit [2, p. 3] and J. Doe [2, p. 4] here.
+

@@ -1,0 +1,25 @@
+A1.
+B Doe2 says. C3. D Smith et al.4 says.
+E5. F6. G7
+H.8
+Q9 R10 S11 T1213
+
+Bibliography
+Doe, Jane. Frogs. P, 1999.
+Doe, Jane. Toads. P, 1999.
+Smith, John, Amy Jones, Carl Brown, and Dan Lee. “Flies.” J 1 (2004): 300–320.
+
+  1see John Smith et al., “Flies,” J 1 (2004): 319–20 and passim; also Jane Doe, Frogs (P, 1999), chap. 1.
+  2Frogs, 319–20.
+  3“Flies,” 1234–39.
+  4“Flies”.
+  5Doe, Frogs; Smith et al., “Flies”.
+  6Smith et al., “Flies,” 101–8; Doe, Frogs, ii, A, x.
+  7Doe, Frogs, sec. 3; Jane Doe, Toads (P, 1999), 4–6, 9.
+  8Explicit (Doe, Frogs, 3) and Doe, Frogs, 4 here.
+  9cf. Doe, Frogs, 12 emphasis added; Smith et al., “Flies”.
+  10Doe, Frogs, 99 years later.
+  11Doe, Frogs; Smith et al., “Flies”.
+  12Doe, Frogs.
+  13“Flies”.
+
