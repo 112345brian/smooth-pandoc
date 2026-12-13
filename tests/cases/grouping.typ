@@ -16,4 +16,6 @@ different authors: @twin1[p:] and @twin2[p:p. 3] | #pc("[-@twin1, p. 3]") #pc("[
 
 same author: @pair1[p:] and @pair2[p:] | @pair1 | @pair2
 
+empty brackets: @doe99[] | #cite(<doe99>, supplement: []) | #cite(<doe99>, form: "prose", supplement: [])
+
 #bibliography(path("/tests/refs.bib"))

@@ -4,6 +4,7 @@ pct: J. Doe [1, p. 3], [2] | J. Doe [1], [2]
 words stay put: [1], cf. [2]
 different authors: S. Kapoor [3] and Y. Deng [4, p. 3] | [3, p. 3] [4, p. 3]
 same author: J. Roe [5] and J. Roe [6] | [5] | [6]
+empty brackets: [1] | [1] | J. Doe [1]
 
 Bibliography
 [1] J. Doe, Frogs. P, 1999.

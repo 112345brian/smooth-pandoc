@@ -4,6 +4,7 @@ pct: Doe (1999, 3; Smith et al. 2004) | Doe (1999; Smith et al. 2004)
 words stay put: (Doe 1999, cf. (Smith et al. 2004))
 different authors: Kapoor (2024) and Deng (2024, 3) | (2024, 3) (2024, 3)
 same author: Roe (2011a) and Roe (2011b) | (Roe 2011a) | (Roe 2011b)
+empty brackets: (Doe 1999) | (Doe 1999) | Doe (1999)
 
 Bibliography
 Deng, Yu. 2024. Identifying. P.

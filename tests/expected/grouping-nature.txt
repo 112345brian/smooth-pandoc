@@ -4,6 +4,7 @@ pct: Doe, J.1,2 | Doe, J.1,2
 words stay put: 1, cf. 2
 different authors: Kapoor, S.3 and Deng, Y.4 |34
 same author: Roe, J.5 and Roe, J.6 |5 |6
+empty brackets:1 |1 | Doe, J. 1
 
 Bibliography
 1. Doe, J. Frogs. (P, 1999).

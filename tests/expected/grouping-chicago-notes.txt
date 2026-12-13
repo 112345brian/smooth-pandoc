@@ -4,6 +4,7 @@ pct: Doe6 | Doe7
 words stay put:8
 different authors: Sam Kapoor9 and Yu Deng10 |1112
 same author: Jan Roe13 and Jan Roe14 |15 |16
+empty brackets:17 |18 | Doe (Frogs.
 
 Bibliography
 Deng, Yu. Identifying. P, 2024.
@@ -29,4 +30,6 @@ Smith, John, Amy Jones, Carl Brown, and Dan Lee. “Flies.” J 1 (2004): 300–
   14Beta.
   15Roe, Alpha.
   16Roe, Beta.
+  17Doe, Frogs.
+  18Doe, Frogs.
 
